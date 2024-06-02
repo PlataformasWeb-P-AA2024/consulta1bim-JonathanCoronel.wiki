@@ -73,7 +73,7 @@ echo "mongodb-org-tools hold" | sudo dpkg --set-selections
 
 <div>
 <p style = 'text-align:center;'>
-<img src="https://mma.prnewswire.com/media/384058/MongoDB_Logo.jpg?p=facebook" width="800px">
+<img src="https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JonathanCoronel/blob/main/imagenes/mogodb.png" width="800px">
 </p>
 </div>
 
