@@ -77,3 +77,13 @@ echo "mongodb-org-tools hold" | sudo dpkg --set-selections
 </p>
 </div>
 
+## Bibliografias
+Haridas, S. (2024, 11 febrero). How to install MongoDB on Ubuntu 22.04 - Shrihari Haridas - Medium. Medium. https://shrihariharidas73.medium.com/how-to-install-mongodb-on-ubuntu-22-04-f511237ec2c3
+
+How to Install MongoDB on Ubuntu 22.04. (s. f.). Cherry Servers. https://www.cherryservers.com/blog/install-mongodb-ubuntu-22-04
+
+Install MongoDB Community Edition on Ubuntu - MongoDB Manual v7.0. (s. f.). https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/
+
+Robledano, A. (2023, 14 abril). Qué es MongoDB. OpenWebinars.net. https://openwebinars.net/blog/que-es-mongodb/
+
+
